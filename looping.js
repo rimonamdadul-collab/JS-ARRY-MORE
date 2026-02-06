@@ -19,3 +19,6 @@ while (n < numbers.length){
     console.log(numbers[n]);
     n++;
 }
+for (friend of friends){
+    console.log(friend)
+}
