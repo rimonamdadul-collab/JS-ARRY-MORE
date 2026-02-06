@@ -16,4 +16,4 @@ for (let i =0; i <numbers.length; i++){
     rev_rev_numbers.unshift(num)
 }
 console.log(rev_rev_numbers)
-for (let i =  )
+for (let i = ) 
